@@ -1,24 +1,37 @@
-// File with team details and who did which part of the code
-SECTION:       S05
+CS213 ASSIGNMENT 3 - PART 2
+TEAM INFORMATION
 
-ZIP_FILE:      CS213_A2_Part2_S05_ID1_ID2_ID3_ID4.zip
+SCOPE
+Instructor-approved single-student exception:
+  Individual games: #5 Misere Tic-Tac-Toe; #1 SUS
+  Group games:      #9 Numerical Tic-Tac-Toe; #13 Memory Tic-Tac-Toe
 
-ID1:           20250001
-NAME1:         Full Name
-FILES1:        Memory.h, Memory.cpp
+STUDENT DETAILS - COMPLETE BEFORE UPLOAD
+SECTION:              [FILL IN]
+TA_FIRST_NAME:        [FILL IN]
+STUDENT_ID:           [FILL IN]
+STUDENT_NAME:         [FILL IN]
+STUDENT_EMAIL:        [FILL IN]
 
-ID2:           20250002
-NAME2:         Full Name
-FILES2:        CPU.h, CPU.cpp
+WORK DIVISION
+Framework design / UML / XO explanation: Single student
+Individual games #5 and #1:               Single student
+Group games #9 and #13:                   Single student
+Integrated menu and development checks:   Single student
+Smart AI bonus for both individual games: Single student
+Windows GUI bonus source:                 Single student
 
-ID3:           20250003
-NAME3:         Full Name
-FILES3:        Machine.h, Machine.cpp
+EVIDENCE - COMPLETE BEFORE UPLOAD
+GITHUB_PRIVATE_REPO:    [FILL IN URL]
+GITHUB_SCREENSHOT:      [ADD SCREENSHOT TO REPORT]
+PUBLIC_DEMO_VIDEO:      [FILL IN PUBLIC 6-10 MINUTE VIDEO URL]
+PEER_REVIEW_EXCEPTION:  [RECORD THE INSTRUCTOR-APPROVED ARRANGEMENT]
 
-ID4:           20250004
-NAME4:         Full Name
-FILES4:        A2-S05-IDs.cpp
+BONUS STATUS
+SMART_AI: Minimax players for Misere and SUS are implemented and were exercised
+          through automated development checks.
+GUI: Unified Win32 GUI source covers Classic XO, Misere, SUS, Numerical, and
+     Memory. Build and runtime verification on Windows/MSVC are still required.
 
-GITHUB:        https://github.com/...
-VIDEO_DESIGN:  https://youtube.com/...
-VIDEO_GUI:     https://youtube.com/...   (leave blank if no GUI)
+ZIP_FILE_PATTERN
+A3_Sxx_Part2_TAFirstName_YourIDs.zip

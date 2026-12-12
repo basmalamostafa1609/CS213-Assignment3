@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "CS213-As.64f08069\\x64\\Debug\\main.obj",
+            "outputs": [
+                "CS213-As.64f08069\\x64\\Debug\\main.cpp.obj.dt.module.json",
+                "CS213-As.64f08069\\x64\\Debug\\main.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}
