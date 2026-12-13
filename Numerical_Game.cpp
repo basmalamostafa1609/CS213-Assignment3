@@ -1,4 +1,3 @@
-
 #include "Numerical_Game.h"
 
 #include <iostream>

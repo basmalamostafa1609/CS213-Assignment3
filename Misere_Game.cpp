@@ -1,9 +1,9 @@
-
 #include "Misere_Game.h"
 #include <algorithm>
 #include <iostream>
 #include <limits>
 #include <utility>
+
 
 namespace {
 
@@ -29,8 +29,6 @@ namespace {
 }
 
 // ==================== Misere Tic-Tac-Toe ====================
-
-// Board
 
 MisereBoard::MisereBoard() : bgf::Board<char>(3, 3, BLANK) {
 }

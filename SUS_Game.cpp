@@ -6,7 +6,6 @@
 #include <limits>
 #include <utility>
 
-// ==================== Helper Function ====================
 
 namespace {
 

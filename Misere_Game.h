@@ -1,6 +1,3 @@
-
-#pragma once
-
 #include "BoardGame_Framework.h"
 #include <array>
 #include <memory>
@@ -10,7 +7,6 @@
 #include <vector>
 
 // ==================== Misere Tic-Tac-Toe ====================
-// Making a line of three means losing the game.
 
 class MisereBoard : public bgf::Board<char> {
 private:

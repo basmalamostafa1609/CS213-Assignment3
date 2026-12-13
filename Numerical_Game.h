@@ -7,10 +7,7 @@
 #include <utility>
 #include <vector>
 
-// Player 1 uses odd numbers: 1, 3, 5, 7, 9.
-// Player 2 uses even numbers: 2, 4, 6, 8.
-// A player wins by completing a row, column, or diagonal
-// whose sum is 15.
+// ==================== Numerical Tic-Tac-Toe ====================
 
 class NumericalBoard : public bgf::Board<int> {
 private:
@@ -35,6 +32,8 @@ public:
     std::vector<bgf::Move<int>> get_valid_moves(
         int player_parity) const override;
 };
+
+// ==================== Numerical Console UI ====================
 
 class NumericalConsoleUI : public bgf::ConsoleUI<int> {
 public:

@@ -58,14 +58,14 @@ int main() {
     int choice;
 
     while (true) {
+
         std::cout << "\n========================================\n"
             << "         FCAI BOARD GAMES SUITE\n"
             << "========================================\n"
-            << "1. Classic X-O (reference game)\n"
-            << "2. Misère Tic Tac Toe (#5)\n"
-            << "3. SUS (#1)\n"
-            << "4. Numerical Tic-Tac-Toe (#9)\n"
-            << "5. Memory Tic-Tac-Toe (#13)\n"
+            << "1. SUS (#1)\n"
+            << "2. Misere Tic Tac Toe (#5)\n"
+            << "3. Numerical Tic-Tac-Toe (#9)\n"
+            << "4. Memory Tic-Tac-Toe (#13)\n"
             << "0. Exit\n"
             << "Choose a game: ";
 
@@ -82,7 +82,7 @@ int main() {
 
         switch (choice) {
         case 1:
-            play_xo();
+            play_sus();
             break;
 
         case 2:
@@ -90,14 +90,10 @@ int main() {
             break;
 
         case 3:
-            play_sus();
-            break;
-
-        case 4:
             play_numerical();
             break;
 
-        case 5:
+        case 4:
             play_memory();
             break;
 

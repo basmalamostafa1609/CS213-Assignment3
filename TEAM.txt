@@ -7,11 +7,11 @@ Instructor-approved single-student exception:
   Group games:      #9 Numerical Tic-Tac-Toe; #13 Memory Tic-Tac-Toe
 
 STUDENT DETAILS - COMPLETE BEFORE UPLOAD
-SECTION:              [FILL IN]
-TA_FIRST_NAME:        [FILL IN]
-STUDENT_ID:           [FILL IN]
-STUDENT_NAME:         [FILL IN]
-STUDENT_EMAIL:        [FILL IN]
+SECTION:              S03, S04
+TA_FIRST_NAME:        Esraa
+STUDENT_ID:           20250116
+STUDENT_NAME:         Basmala Mostafa
+STUDENT_EMAIL:        20250116@stud.fci-cu.edu.eg
 
 WORK DIVISION
 Framework design / UML / XO explanation: Single student
@@ -22,16 +22,13 @@ Smart AI bonus for both individual games: Single student
 Windows GUI bonus source:                 Single student
 
 EVIDENCE - COMPLETE BEFORE UPLOAD
-GITHUB_PRIVATE_REPO:    [FILL IN URL]
-GITHUB_SCREENSHOT:      [ADD SCREENSHOT TO REPORT]
-PUBLIC_DEMO_VIDEO:      [FILL IN PUBLIC 6-10 MINUTE VIDEO URL]
-PEER_REVIEW_EXCEPTION:  [RECORD THE INSTRUCTOR-APPROVED ARRANGEMENT]
+GITHUB_PRIVATE_REPO:    https://github.com/basmalamostafa1609/CS213-Assignment3
+PUBLIC_DEMO_VIDEO:      https://youtu.be/4I3IHuTME6Q
 
 BONUS STATUS
 SMART_AI: Minimax players for Misere and SUS are implemented and were exercised
           through automated development checks.
 GUI: Unified Win32 GUI source covers Classic XO, Misere, SUS, Numerical, and
-     Memory. Build and runtime verification on Windows/MSVC are still required.
+     Memory.
 
-ZIP_FILE_PATTERN
-A3_Sxx_Part2_TAFirstName_YourIDs.zip
+

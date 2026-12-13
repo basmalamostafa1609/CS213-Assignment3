@@ -1,6 +1,3 @@
-
-#pragma once
-
 #include "BoardGame_Framework.h"
 #include <array>
 #include <memory>
@@ -10,8 +7,6 @@
 #include <vector>
 
 // ==================== SUS Game ====================
-// Players use S and U to form SUS lines.
-// The player with the highest score wins.
 
 class SUSBoard : public bgf::Board<char> {
 private:
